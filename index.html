@@ -1,0 +1,140 @@
+<html>
+
+<head>
+
+<title>UMT Login</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+<!-- Font Awesome Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+body{
+background-image:url("https://sktlms.umt.edu.pk/moodle/pluginfile.php/1/theme_moove/loginbgimg/1765947176/SKT-LMS%20LoginPage%204.jpg");
+background-size:cover;
+background-repeat:no-repeat;
+background-position:center;
+font-family:Poppins, sans-serif;
+}
+
+/* Logo */
+.logo{
+display:block;
+margin:auto;
+margin-top:20px;
+}
+
+/* Login box */
+.loginbox{
+background:white;
+width:320px;
+padding:20px;
+margin:auto;
+margin-top:40px;
+border-radius:5px;
+}
+
+/* Heading */
+h3{
+font-size:19.2px;
+font-weight:normal;
+margin-bottom:15px;
+}
+
+/* Input container */
+.input-box{
+position:relative;
+margin-bottom:10px;
+}
+
+/* Icon inside input */
+.input-box i{
+position:absolute;
+left:10px;
+top:10px;
+color:#555;
+}
+
+/* Input field */
+.input-box input{
+width:100%;
+padding:8px 10px 8px 35px; /* left space for icon */
+box-sizing:border-box;
+}
+
+/* Button */
+button{
+background:#0b7ea3;
+color:white;
+padding:10px;
+width:100%;
+border:none;
+font-size:15px;
+cursor:pointer;
+}
+
+button:hover{
+background:#095f7c;
+}
+
+/* Link */
+a{
+font-size:15px;
+color:#0b7ea3;
+text-decoration:none;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- LOGO -->
+<img src="https://sktlms.umt.edu.pk/moodle/pluginfile.php/1/core_admin/logo/0x200/1765947176/umt%20logo%202020.png" width="171" height="200" class="logo"> 
+
+<div class="loginbox">
+
+<h3>Already have an account?</h3>
+
+<!-- Username -->
+<div class="input-box">
+<i class="fa fa-user"></i>
+<input type="text" placeholder="Username">
+</div>
+
+<!-- Password -->
+<div class="input-box">
+<i class="fa fa-lock"></i>
+<input type="password" placeholder="Password">
+</div>
+
+<input type="checkbox"> Remember username
+
+<br><br>
+
+<button onclick="login()">Log in</button>
+
+<br><br>
+
+<a href="#">Forgotten your username or password?</a>
+
+</div>
+
+<script>
+function login(){
+alert("Login button clicked!");
+}
+</script>
+
+</body>
+
+</html>
+
+
+
+
+
